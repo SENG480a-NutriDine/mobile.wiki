@@ -1,27 +1,27 @@
 # Primary features 
 
-* Nutrition data for various meals
+### Nutrition data for various meals
  - Description:  App displays meals without picture of meal and detailed nutrition data:
  - RequiresDatabase configured, read database, ui
  - Due:  Milestone 1 
  - Status: Not started
  - Time: 8 hrs
 
-* Admin page to enter meal data 
+### Admin page to enter meal data 
 - Description: Admin page allows priviledged user to enter meal data manually from app
 - Requires:  User login, write access to database 
 - Due:      Milestone 1
 - Status:  In progress
 - Time Estimation:   14 hrs
 
-* Login as user
+### Login as user
 - Description:  Allows users to maintain user specific information
 - Requires:   Database 
 - Due:        milestone 1 
 - Status:    in progress
 - Time Estimation:   6 hrs
 
-* Filter meals based on nutrition data
+### Filter meals based on nutrition data
 - Description: Allows all users to search for meals meeting criterion 
 - Requires:    Database, user info, 
 - Due:     Milestone 2
@@ -29,23 +29,23 @@
 - Time Estimation:   12hrs
 
 
-# Maybes
+# Minor
 
-* Delivery 
+### Delivery 
 - Description: A sequence of pages allowing users to deliver food 
 - Requires:    User data, meals, auth
 - Due:     Milestone 3
 - Status:  Not started 
 - Time Estimation:   12hrs
 
-* Deals/Promotion banner 
+### Deals/Promotion banner 
 - Description: Displays ongoing meal promotions
 - Requires:    Database
 - Due:     Milestone 3
 - Status:  Not started 
 - Time Estimation:   12hrs
 
-* Suggest meal to user
+### Suggest meal to user
 - Description: Suggests meals to users based on preference
 - Requires:    Database, user info, 
 - Due:     Milestone 3
