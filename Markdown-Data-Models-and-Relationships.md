@@ -57,10 +57,10 @@ foods | array | Array of food item IDs in the menu.
 
 ## User to Food (Favorites):
 
-A **User** can have a list of **favorite Food items**. This is indicated by the **'favorites'** attribute in the **User entity**, which holds an array of **'foodIds'** that reference the Food items the user has marked as **favorites**.
+- A **User** can have a list of **favorite Food items**. This is indicated by the **'favorites'** attribute in the **User entity**, which holds an array of **'foodIds'** that reference the Food items the user has marked as **favorites**.
 
 ## User to Restaurant (Ratings):
 
-If users are able to rate restaurants, there would typically be a **'Ratings'** subcollection in the **'Restaurant'** entity where each document contains a **'userId'** and a **'rating'**. The **average_rating** and **rating_counts** in the **Restaurant entity** would be updated based on these user ratings.
+- If users are able to rate restaurants, there would typically be a **'Ratings'** subcollection in the **'Restaurant'** entity where each document contains a **'userId'** and a **'rating'**. The **average_rating** and **rating_counts** in the **Restaurant entity** would be updated based on these user ratings.
 
 
