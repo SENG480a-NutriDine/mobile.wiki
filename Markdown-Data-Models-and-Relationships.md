@@ -47,7 +47,7 @@ foods | array | Array of food item IDs in the menu.
 
 ## Restaurant to Menu:
 
-A Restaurant can have multiple Menus. This is represented by the menus attribute in the Restaurant entity, which contains an array of menuIds. Each menuId refers to a unique Menu.
+A **Restaurant** can have multiple **Menus**. This is represented by the **'menus'** attribute in the **Restaurant entity**, which contains an array of **'menuIds'**. Each **'menuId'** refers to a unique **Menu**.
 
 ## Menu to Food:
 
