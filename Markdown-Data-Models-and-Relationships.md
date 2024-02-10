@@ -1,47 +1,56 @@
 ## User Data Model 
-Field | Type | Description
--- | -- | --
-userId | string | Unique identifier for the user.
-f_name | string | The user's first name.
-l_name | string | The user's last name.
-email | string | The user's email address.
-phone_number | string | The user's phone number.
-location | object | Object containing latitude and longitude.
-address | string | The user's physical address.
-favourites | array | Array of strings representing favourite items.
-referral_code | string | Code used for referring new users.
-referrals | integer | The number of referrals made by the user.
 
-## Restaurant Data Model
+Attribute | Type | Description | Required
+-- | -- | -- | --
+userId | string | Unique identifier for the user. | True
+f_name | string | First name of the user. | True
+l_name | string | Last name of the user. | True
+email | string | Email address of the user. | True
+phone_number | string | Phone number of the user. | True
+address | string | Physical address of the user. | True
+favorites | string[] | List of food item IDs marked as favorites by the user. | False
 
-Field | Type | Description
--- | -- | --
-restaurantId | string | Unique identifier for the restaurant.
-name | string | The name of the restaurant.
-location | object | Object containing latitude and longitude.
-address | string | The restaurant's physical address.
-rating_counts | object | Object holding the count of ratings (1 to 5 stars).
-average_rating | number | The average rating of the restaurant.
-menus | array | Array of menu IDs associated with the restaurant.
+## Nutritional Data Model
+
+Attribute | Type | Description | Required
+-- | -- | -- | --
+calories | { quantity: number; unit: string; } | Total caloric content of the food item. | True
+protein | { quantity: number; unit: string; } | Total protein content of the food item. | True
+fat | { quantity: number; unit: string; } | Total fat content of the food item. | True
+carbohydrates | { quantity: number; unit: string; } | Total carbohydrate content of the food item. | True
+fiber | { quantity: number; unit: string; } \| null | Fiber content of the food item, if applicable. | False
+glutenFree | boolean | Indicates if the food item is gluten-free. | False
+dairyFree | boolean | Indicates if the food item is dairy-free. | False
+vegetarian | boolean | Indicates if the food item is suitable for vegetarians. | False
+vegan | boolean | Indicates if the food item is vegan. | False
 
 ## Food Data Model
 
-Field | Type | Description
--- | -- | --
-foodId | string | Unique identifier for the food item.
-name | string | The name of the food item.
-description | string | Description of the food item.
-nutritionalData | object | Object containing nutritional information.
-menuId | string | Identifier for the menu this item belongs to.
+Attribute | Type | Description | Required
+-- | -- | -- | --
+foodId | string | Unique identifier for the food item. | True
+name | string | Name of the food item. | True
+description | string | Description of the food item. | True
+nutritionalData | NutritionalData | Nutritional information of the food item. | True
+menuUid | string | Unique identifier of the menu this food item belongs to. | True
+restaurantUid | string | Unique identifier of the restaurant offering this food item. | True
+
+## Restaurant Data Model
+
+Attribute | Type | Description | Required
+-- | -- | -- | --
+restaurantId | string | Unique identifier for the restaurant. | True
+name | string | Name of the restaurant. | True
+rating_counts | RatingCounts | Rating counts split by rating value (1-5 stars). | True
+average_rating | number | Average rating of the restaurant. | True
 
 ## Menu Data Model
 
-Field | Type | Description
--- | -- | --
-menuId | string | Unique identifier for the menu.
-name | string | The name of the menu.
-restaurantId | string | Identifier for the associated restaurant.
-foods | array | Array of food item IDs in the menu.
+Attribute | Type | Description | Required
+-- | -- | -- | --
+menuId | string | Unique identifier for the menu. | True
+name | string | Name of the menu. | True
+restaurantUid | string | Unique identifier of the restaurant that offers this menu. | True
 
 # Relationships Description
 
