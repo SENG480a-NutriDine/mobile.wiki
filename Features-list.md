@@ -1,74 +1,92 @@
-# Milestone 1:
-## Primary features 
+# Primary features 
 
-### Meals are viewable
-- Description:
-- Requires: Database configuration, mobile app configuration, DB fetch, frontend UI
+### Login + Registration
+- Description: New users can create an account, then log in. Users can access the app without an account with limited features.
+- Requires: Frontend + Backend configuration
 - Due: Milestone 1
-- Time: 8hrs
 - Status: In Review
-- Limitations: No photos at this stage, very rough UI 
+- Time: 12hrs
 
 ### Form to enter meal data 
-- Description: A form that allows for easy meal entry. Incudes all nutritional data, and restaurant/menu linking
-- Requires:  Data Modelling, DB Read & Write, extensive logic and data validation
+- Description: A form that allows for easy meal entry. Includes all nutritional data and restaurant/menu linking.
+- Requires:  Data Modelling, DB Read & Write, extensive logic and data validation.
 - Due: Milestone 1
 - Time: 20hrs
 - Status:  Complete
-- Limitations: No Restaurant or menu submission info. Form will be later be hidden to only grant access to privileged users access.
 
------------------------------
+### Home Page
+- Description: The default page of the app allows users to make quick meal decisions (restaurants, filter by 'high-protein' buttons ...etc)
+- Requires: Database configuration, mobile app configuration, DB fetch, frontend UI
+- Due: Milestone 1 + 2
+- Time: 
+  - Milestone 1: 8 hrs
+  - Milestone 2: 22 hrs
+- Status: 
+  - Milestone 1 - In Review
+  - Milestone 2 - Not started
+- More Info: 
+  - Milestone 1 - The MVP: Setup components, general page structure. No photos, very rough UI, filtration capabilities limited
+  - Milestone 2 - Polished UI, button and features fully functional.
 
-### Nutrition data for various meals
- - Description:  App displays meals without picture of meal and detailed nutrition data:
- - RequiresDatabase configured, read database, ui
- - Due:  Milestone 1 
- - Status: Not started
- - Time: 8 hrs
+### Filtration Page
+- Description: Users can find a meal across the entire DB based on their macronutrient needs.
+- Requires: Data modelling, seeded DB, app layout 
+- Due: Milestone 2
+- Status: Not started
+- Time Estimation: 24hrs
 
-### Admin page to enter meal data 
-- Description: Admin page allows priviledged user to enter meal data manually from app
-- Requires:  User login, write access to database 
-- Due:      Milestone 1
-- Status:  In progress
-- Time Estimation:   14 hrs
+### Redirect to the purchase location
+- Description: When a user wants to buy a food item, they click an in-app link to take them to the site/app that can be used to facilitate the purchase
+- Requires: Home Page, Filtration Page, Food Form
+- Due: Milestone 2
+- Status: In Progress 
+  - Collect Redirection Data: complete
+  - UI to redirect: Not Started
+- Time: 8hrs
 
-### Login as user
-- Description:  Allows users to maintain user specific information
-- Requires:   Database 
-- Due:        milestone 1 
-- Status:    in progress
-- Time Estimation:   6 hrs
+### Location Data
+- Description: Integrate google maps API and phone geolocation to inform users how far away various meals and restaurants are.
+- Requires: Home Page completion
+- Due: Milestone 3
+- Status: Not started
+- Time Estimation: 18hrs
 
-### Filter meals based on nutrition data
-- Description: Allows all users to search for meals meeting criterion 
-- Requires:    Database, user info, 
-- Due:     Milestone 2
-- Status:  Not started 
-- Time Estimation:   12hrs
+### Implement Advertisements
+- Description: Integrate Google advertisement service API to generate income.
+- Requires: Completion of home page.
+- Due: Milestone 3
+- Status: Not started
+- Time Estimation: 20hrs
 
+# Nice to have features
 
-# Minor
+### User favourite meals
+- Description: Users can 'favourite' a meal, and quickly find those meals for re-order
+- Requires: Home Page completion
+- Due: Milestone 3
+- Status: Not Started
+- Time Estimation: 10hrs
 
 ### Delivery 
-- Description: A sequence of pages allowing users to deliver food 
-- Requires:    User data, meals, auth
+- Description: Integration with companies like door DoorDash and UberEats to seamlessly facilitate the hand-off of ordering food between apps.
+- Requires:    3rd party API research
 - Due:     Milestone 3
 - Status:  Not started 
-- Time Estimation:   12hrs
+- Time Estimation:   30hrs
 
-### Deals/Promotion banner 
+### Deals / Promotion banner 
 - Description: Displays ongoing meal promotions
-- Requires:    Database
+- Requires:    Database migration, business integration, manual updates
 - Due:     Milestone 3
 - Status:  Not started 
-- Time Estimation:   12hrs
+- Time Estimation:   25hrs
 
-### Suggest meal to user
-- Description: Suggests meals to users based on preference
-- Requires:    Database, user info, 
-- Due:     Milestone 3
-- Status:  Not started 
-- Time Estimation:   16hrs
+###
+- Description:
+- Requires:
+- Due:
+- Status:
+- Time Estimation: 
+
 
 
