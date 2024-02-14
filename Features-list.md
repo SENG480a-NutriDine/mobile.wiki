@@ -1,4 +1,4 @@
-# Primary features 
+# Primary Features 
 
 ### Login + Registration
 - Description: New users can create an account, then log in. Users can access the app without an account with limited features.
@@ -58,7 +58,7 @@
 - Status: Not started
 - Time Estimation: 20hrs
 
-# Nice to have features
+# Nice-To-Have Features
 
 ### User favourite meals
 - Description: Users can 'favourite' a meal, and quickly find those meals for re-order
@@ -80,13 +80,3 @@
 - Due:     Milestone 3
 - Status:  Not started 
 - Time Estimation:   25hrs
-
-###
-- Description:
-- Requires:
-- Due:
-- Status:
-- Time Estimation: 
-
-
-
