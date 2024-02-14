@@ -1,4 +1,23 @@
-# Primary features 
+# Milestone 1:
+## Primary features 
+
+### Meals are viewable
+- Description:
+- Requires: Database configuration, mobile app configuration, DB fetch, frontend UI
+- Due: Milestone 1
+- Time: 8hrs
+- Status: In Review
+- Limitations: No photos at this stage, very rough UI 
+
+### Form to enter meal data 
+- Description: A form that allows for easy meal entry. Incudes all nutritional data, and restaurant/menu linking
+- Requires:  Data Modelling, DB Read & Write, extensive logic and data validation
+- Due: Milestone 1
+- Time: 20hrs
+- Status:  Complete
+- Limitations: No Restaurant or menu submission info. Form will be later be hidden to only grant access to privileged users access.
+
+-----------------------------
 
 ### Nutrition data for various meals
  - Description:  App displays meals without picture of meal and detailed nutrition data:
