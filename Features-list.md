@@ -18,7 +18,7 @@
 - Description: The default page of the app allows users to make quick meal decisions (restaurants, filter by 'high-protein' buttons ...etc)
 - Requires: Database configuration, mobile app configuration, DB fetch, frontend UI
 - Due: Milestone 1 + 2
-- Time: 
+- Time Estimation: 
   - Milestone 1: 8 hrs
   - Milestone 2: 22 hrs
 - Status: 
@@ -42,7 +42,7 @@
 - Status: In Progress 
   - Collect Redirection Data: complete
   - UI to redirect: Not Started
-- Time: 8hrs
+- Time Estimation: 8hrs
 
 ### Location Data
 - Description: Integrate google maps API and phone geolocation to inform users how far away various meals and restaurants are.
@@ -60,23 +60,31 @@
 
 # Nice-To-Have Features
 
+### Restuarant-Admin accounts
+- Description: Restaurants that opt-in can be granted access to the food form, so they can update their restaurant meals, menus and food items without NutriDine intervention (after being validated)
+- Requires: Enough users that data management is challenging in-house
+- Due: Out of scope
+- Status: Not Started
+- Time Estimation: 20hrs
+
+
 ### User favourite meals
 - Description: Users can 'favourite' a meal, and quickly find those meals for re-order
 - Requires: Home Page completion
-- Due: Milestone 3
+- Due: Milestone 3 or out of scope
 - Status: Not Started
 - Time Estimation: 10hrs
 
 ### Delivery 
 - Description: Integration with companies like door DoorDash and UberEats to seamlessly facilitate the hand-off of ordering food between apps.
-- Requires:    3rd party API research
-- Due:     Milestone 3
+- Requires: 3rd party API research
+- Due: Out of scope
 - Status:  Not started 
 - Time Estimation:   30hrs
 
 ### Deals / Promotion banner 
 - Description: Displays ongoing meal promotions
-- Requires:    Database migration, business integration, manual updates
-- Due:     Milestone 3
+- Requires: Database migration, business integration, manual updates
+- Due: Milestone 3 or Out of scope
 - Status:  Not started 
-- Time Estimation:   25hrs
+- Time Estimation: 25hrs
