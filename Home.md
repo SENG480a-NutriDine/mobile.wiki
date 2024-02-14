@@ -1,6 +1,6 @@
-Welcome to the NutriDine wiki!
+## Welcome to the NutriDine wiki!
 
-Team members:
+### Team members:
 * Abraham Rostampoor (@abraham-rostampoor)
 * Seyedmehrad Adimi (@mehradadimi)
 * John McKinnon (@johnmck95)
