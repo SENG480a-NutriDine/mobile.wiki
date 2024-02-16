@@ -1,5 +1,6 @@
-## User Data Model 
+### PAGE IS OUTDATED: TO BE UPDATED SHORTLY
 
+## User Data Model 
 Attribute | Type | Description | Required
 -- | -- | -- | --
 userId | string | Unique identifier for the user. | True
