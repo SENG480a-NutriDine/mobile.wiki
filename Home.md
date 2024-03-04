@@ -1,10 +1,3 @@
-## Welcome to the NutriDine wiki!
-Please use the _Pages_ menu on the right to navigate the wiki.
-
-### Team members:
-* Abraham Rostampoor (@abraham-rostampoor)
-* Seyedmehrad Adimi (@mehradadimi)
-* John McKinnon (@johnmck95)
-* Salam Fazil (@salamf)
+**This wiki has been deprecated outdated wiki. Please visit the [WebApp Wiki](https://github.com/SENG480a-NutriDine/webapp/wiki).**
 
 
